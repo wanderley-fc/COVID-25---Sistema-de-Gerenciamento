@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
+<?import javafx.geometry.*?>
+
+<BorderPane xmlns="http://javafx.com/javafx/17" xmlns:fx="http://javafx.com/fxml/1" 
+            fx:controller="Views.DlgListarController" stylesheets="@styles/style.css">
+    <top>
+        <Label text="Listagem de Registros" style="-fx-background-color: #FFB266; -fx-font-size: 18px;" >
+            <padding>
+                <Insets top="15" left="15" right="15" bottom="15"/>
+            </padding>
+        </Label>
+    </top>
+    
+    <center>
+        <VBox styleClass="conteudo-box">
+            <TextArea fx:id="txtConteudo" editable="false" wrapText="true" styleClass="conteudo-texto" VBox.vgrow="ALWAYS"/>
+        </VBox>
+    </center>
+    
+    <bottom>
+        <HBox alignment="CENTER_RIGHT" spacing="10" style="-fx-background-color: #FFB266; -fx-padding: 10;">
+            <Button text="📤 Exportar" styleClass="button-exImp" onAction="#handleExportar"/>
+            <Button text="❌ Cancelar" styleClass="button-cancel" onAction="#handleCancelar"/>
+        </HBox>
+    </bottom>
+</BorderPane>

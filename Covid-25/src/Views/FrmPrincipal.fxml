@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
+<?import javafx.scene.chart.PieChart?>
+
+<BorderPane fx:id="rootPane" xmlns="http://javafx.com/javafx/24" fx:controller="Views.FrmPrincipalController" 
+            xmlns:fx="http://javafx.com/fxml/1" stylesheets="@styles/style.css">
+    <!-- Topo - Barra de Botões Principais -->
+    <top>
+        <HBox spacing="10" style="-fx-background-color: #FFB266; -fx-padding: 10;">
+            <!-- Botão Inserir/Editar com Menu -->
+            <MenuButton fx:id="menuInserirEditar" text="Inserir/Editar" styleClass="button-mainFrm" >
+                <items>
+                    <MenuItem text="Inserir Paciente" onAction="#onInserirPaciente"/>
+                    <MenuItem text="Editar Paciente" onAction="#onEditarPaciente"/>
+                    <MenuItem text="Inserir Teste" onAction="#onInserirTeste"/>
+                    <MenuItem text="Inserir Óbito" onAction="#onInserirObito"/>
+                </items>
+            </MenuButton>
+            
+            <!-- Botão Remover com Menu -->
+            <MenuButton fx:id="menuRemover" text="Remover"  styleClass="button-mainFrm">
+                <items>
+                    <MenuItem text="Remover Paciente" onAction="#onRemoverPaciente"/>
+                    <MenuItem text="Remover Teste" onAction="#onRemoverTeste"/>
+                    <MenuItem text="Remover Óbito" onAction="#onRemoverObto"/>
+                </items>
+            </MenuButton>
+            
+            <!-- Botão Importar com Menu -->
+            <MenuButton fx:id="menuImportar" text="Importar" styleClass="button-mainFrm">
+                <items>
+                    <MenuItem text="Importar Pacientes" onAction="#onImportarPacientes"/>
+                    <MenuItem text="Importar Testes" onAction="#onImportarTestes"/>
+                    <MenuItem text="Importar Óbitos" onAction="#onImportarObtos"/>
+                </items>
+            </MenuButton>
+            
+            <!-- Botão Listar -->
+            <Button fx:id="btnListar" text="Listar" onAction="#onListar" styleClass="button-mainFrm"/>
+            
+            <Button fx:id="btnZerar" text="Resetar" onAction="#onZerar" styleClass="button-mainFrm"/>
+            
+            <!-- Botão Sobre -->
+            <Button fx:id="btnSobre" text="Sobre" onAction="#onSobre" styleClass="button-mainFrm"/>
+        </HBox>
+    </top>
+    
+    <!-- Centro - Área de Conteúdo -->
+    <center>
+        <StackPane fx:id="chartPane">
+            <PieChart fx:id="statusPacientesChart" title="Status dos Pacientes" legendVisible="true" >
+            </PieChart>
+        </StackPane>
+    </center>
+    
+    <!-- Rodapé -->
+    <bottom>
+        <HBox style="-fx-background-color: #FFB266; -fx-padding: 5;" alignment="CENTER_RIGHT">
+            <Label text="COVID-25 - Sistema de Gerenciamento" style="-fx-text-fill: #555;"/>
+        </HBox>
+    </bottom>
+</BorderPane>

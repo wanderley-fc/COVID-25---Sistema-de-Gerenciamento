@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
+
+<VBox xmlns="http://javafx.com/javafx/24" xmlns:fx="http://javafx.com/fxml/1" 
+      spacing="10" style="-fx-padding: 20;"
+      fx:controller="Views.DlgObitoController" styleClass="dialog-pane" stylesheets="@styles/style.css" >
+
+    <children>
+        <Label text="Dados do obito" style="-fx-font-size: 18;"/>
+        <GridPane hgap="10" vgap="10" style="-fx-padding: 5 0 0 0;">
+            <columnConstraints>
+                <ColumnConstraints prefWidth="40"/> 
+                <ColumnConstraints prefWidth="130"/> 
+            </columnConstraints>
+            
+            <Label text="CPF:" GridPane.rowIndex="0" GridPane.columnIndex="0"/>
+            <TextField fx:id="txtCpf" GridPane.rowIndex="0" GridPane.columnIndex="1" prefWidth="150"/>
+            
+            <Label text="Data:" GridPane.rowIndex="1" GridPane.columnIndex="0"/>
+            <DatePicker fx:id="dpDataObito" GridPane.rowIndex="1" GridPane.columnIndex="1" prefWidth="150"/>
+        </GridPane>
+
+        <HBox spacing="10" alignment="CENTER_RIGHT" style="-fx-padding: 10;" >
+                <Button text="✅ Salvar" fx:id="btnSalvar" onAction="#handleSalvar"
+                        defaultButton="true" styleClass="button-confirm"/>
+                <Button text="❌ Cancelar" fx:id="btnCancelar" onAction="#handleCancelar" 
+                        styleClass="button-cancel"/>
+        </HBox>
+    </children>
+</VBox>

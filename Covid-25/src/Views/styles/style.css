@@ -1,0 +1,118 @@
+.root {
+    -fx-font-size: 18px; 
+}
+
+#dlgBuscarRoot {
+    -fx-font-size: 16px;
+    -fx-background-color: #FFE5CC;
+}
+
+#dlgSobreRoot {
+    -fx-font-size: 16px;
+}
+
+#dpDataNascimento {
+    -fx-font-size: 14px;
+}
+
+#dpDataTeste {
+    -fx-font-size: 14px;
+}
+
+#dpDataObito {
+    -fx-font-size: 14px;
+}
+
+.dialog-pane {
+    -fx-background-color: #FFE5CC;
+    -fx-font-size: 15;
+}
+
+.button-mainFrm {
+    -fx-background-color: #FFE5CC;
+    -fx-background-radius: 5;
+}
+
+.button-mainFrm:hover {
+    -fx-background-color: #3890ae;
+}
+
+
+.button-confirm {
+    -fx-background-color: #00CC00;
+    -fx-font-weight: bold;
+    -fx-background-radius: 5;
+    -fx-font-size: 14;
+}
+.button-confirm:hover {
+    -fx-background-color: #1B5E20;
+}
+
+/* Botão Cancelar (Perigo) */
+.button-cancel {
+    -fx-background-color: #FF6666;
+    -fx-background-radius: 5;
+    -fx-font-weight: bold;
+    -fx-font-size: 14;
+}
+.button-cancel:hover {
+    -fx-background-color: #B71C1C;
+}
+/* Botão Procurar (Ação) */
+.button-buscar {
+    -fx-background-color: #33e4ff;
+    -fx-background-radius: 5;
+    -fx-font-weight: bold;
+    -fx-font-size: 14;
+}
+.button-buscar:hover {
+    -fx-background-color: #008fcc;
+}
+
+.button-gray {
+    -fx-background-color: #dcdcdc;
+    -fx-background-radius: 5;
+    -fx-font-weight: bold;
+    -fx-font-size: 14;
+}
+.button-gray:hover {
+    -fx-background-color: #8b8b8b;
+}
+
+.conteudo-box {
+    -fx-background-color: white;
+    -fx-padding: 20;
+    -fx-border-radius: 10;
+    -fx-background-radius: 10;
+    -fx-border-color: #DDDDDD;
+    -fx-border-width: 1;
+    -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.1), 10, 0, 0, 0);
+    -fx-margin: 20;
+}
+
+.conteudo-texto {
+    -fx-font-family: monospace;
+    -fx-font-size: 14;
+    -fx-background-color: transparent;
+    -fx-border-width: 0;
+}
+
+.button-exImp {
+    -fx-background-color: #d7fcff;
+    -fx-background-radius: 5;
+    -fx-font-weight: bold;
+    -fx-font-size: 14;
+}
+
+.button-exImp:hover {
+    -fx-background-color: #86c4c4;
+}
+
+.combo-box {
+    -fx-background-color: white;
+    -fx-border-color: #CCCCCC;
+    -fx-border-radius: 4;
+    -fx-background-radius: 4;
+    -fx-font-size: 14px;
+    -fx-padding: 1 2 1 2;
+}

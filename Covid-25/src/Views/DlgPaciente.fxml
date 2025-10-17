@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
+<?import java.lang.*?>
+
+<VBox id="dlgPacienteRoot" 
+      fx:controller="Views.DlgPacienteController" 
+      xmlns="http://javafx.com/javafx/24" 
+      xmlns:fx="http://javafx.com/fxml/1" spacing="10" style="-fx-padding: 20;" 
+      styleClass="dialog-pane" stylesheets="@styles/style.css" >
+
+    <children>
+        <Label text="Dados do Paciente" style= "-fx-font-size: 18;"/>
+        
+        <VBox spacing="10" style="-fx-padding: 10;">
+            <!-- Linha do Nome -->
+            <HBox spacing="10" alignment="CENTER_LEFT">
+                <Label text="Nome:" prefWidth= "60"/>
+                <TextField fx:id="txtNome" prefWidth="200"/>
+            </HBox>
+            
+            <!-- Linha do CPF -->
+            <HBox spacing="10" alignment="CENTER_LEFT">
+                <Label text="CPF:" prefWidth= "60" />
+                <TextField fx:id="txtCpf" prefWidth="130"/>
+            </HBox>
+            
+            <!-- Linha da Data de Nascimento -->
+            <HBox spacing="10" alignment="CENTER_LEFT">
+                <Label text="Data de Nascimento:" />
+                <DatePicker fx:id="dpDataNascimento" prefWidth="120"/>
+            </HBox>
+            
+            <!-- Linha da Cidade -->
+            <HBox spacing="10" alignment="CENTER_LEFT">
+                <Label text="Cidade:" prefWidth= "60" />
+                <TextField fx:id="txtCidade" prefWidth="200"/>
+            </HBox>
+            
+            <!-- Linha do Estado -->
+            <HBox spacing="10" alignment="CENTER_LEFT">
+                <Label text="Estado:" prefWidth= "60" />
+                <ComboBox fx:id="cmbEstado" prefWidth="80" styleClass="combo-box" />
+            </HBox>
+        </VBox>
+        
+        <HBox spacing="10" alignment="CENTER_RIGHT" style="-fx-padding: 10;">
+            <Button text="✅ Salvar" fx:id="btnSalvar" onAction="#handleSalvar" 
+                    defaultButton="true" styleClass="button-confirm"/>
+            <Button text="❌ Cancelar" fx:id="btnCancelar" onAction="#handleCancelar" 
+                    styleClass="button-cancel"/>
+        </HBox>
+    </children>
+</VBox>

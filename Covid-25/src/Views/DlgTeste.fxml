@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
+
+<VBox xmlns="http://javafx.com/javafx/24" xmlns:fx="http://javafx.com/fxml/1" 
+      spacing="10" style="-fx-padding: 20;"
+      fx:controller="Views.DlgTesteController" styleClass="dialog-pane" stylesheets="@styles/style.css">
+
+    <children>
+        <Label text="Dados do teste" style="-fx-font-size: 18;"/>
+        
+        <!-- CPF -->
+        <HBox spacing="10" alignment="CENTER_LEFT" style="-fx-padding: 5 0 0 0;">
+            <Label text="CPF:" prefWidth="40"/>
+            <TextField fx:id="txtCpf" prefWidth="140"/>
+        </HBox>
+        
+        <!-- Data -->
+        <HBox spacing="10" alignment="CENTER_LEFT">
+            <Label text="Data:" prefWidth="40"/>
+            <DatePicker fx:id="dpDataTeste" prefWidth="140"/>
+        </HBox>
+        
+        <!-- Resultado -->
+        <HBox spacing="10" alignment="CENTER_LEFT">
+            <Label text="Resultado:" prefWidth="70"/>
+            <ComboBox fx:id="comboResultado" prefWidth="110"/>
+        </HBox>
+
+        <HBox spacing="10" alignment="CENTER_RIGHT" style="-fx-padding: 10;">
+            <Button text="✅ Salvar" fx:id="btnSalvar" onAction="#handleSalvar"
+                    defaultButton="true" styleClass="button-confirm"/>
+            <Button text="❌ Cancelar" fx:id="btnCancelar" onAction="#handleCancelar" 
+                    styleClass="button-cancel"/>
+        </HBox>
+    </children>
+</VBox>

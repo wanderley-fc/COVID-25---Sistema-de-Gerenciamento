@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
+
+<VBox xmlns="http://javafx.com/javafx/24" xmlns:fx="http://javafx.com/fxml/1" 
+      spacing="10" style="-fx-padding: 20;"
+      fx:controller="Views.DlgFiltrarController" styleClass="dialog-pane" stylesheets="@styles/style.css">
+
+    <children>
+        <Label text="Filtros" style="-fx-font-size: 18;"/>
+        
+        <!-- Seção Nome -->
+        <HBox spacing="10" alignment="CENTER_LEFT" style="-fx-padding: 5 0 0 0;">
+            <Label text="Nome:" prefWidth="70"/>
+            <TextField fx:id="txtNome" prefWidth="215"/>
+        </HBox>
+
+        <!-- Seção CPF (agora abaixo do Nome) -->
+        <HBox spacing="10" alignment="CENTER_LEFT" style="-fx-padding: 5 0 0 0;">
+            <Label text="CPF:" prefWidth="70"/>
+            <TextField fx:id="txtCpf" prefWidth="130"/>
+        </HBox>
+
+        <!-- Seção Idades -->
+        <HBox spacing="10" alignment="CENTER_LEFT" style="-fx-padding: 5 0 0 0;">
+            <Label text="Idade:" prefWidth="70"/>
+            <Label text="Mín:" prefWidth="35"/>
+            <TextField fx:id="txtMinIdade" prefWidth="50"/>
+            <Label text="Máx:" prefWidth="45" style="-fx-padding: 0 0 0 10;"/>
+            <TextField fx:id="txtMaxIdade" prefWidth="50"/>
+        </HBox>
+
+        <!-- Seção Cadastro -->
+        <HBox spacing="10" alignment="CENTER_LEFT" style="-fx-padding: 5 0 0 0;">
+            <Label text="Cadastro:" prefWidth="70"/>
+            <Label text="Ano:" prefWidth="35"/>
+            <TextField fx:id="txtAno" prefWidth="60"/>
+            <Label text="Mês:" prefWidth="45" style="-fx-padding: 0 0 0 10;"/>
+            <TextField fx:id="txtMes" prefWidth="40"/>
+        </HBox>
+
+        <!-- Seção Status -->
+        <HBox spacing="10" alignment="CENTER_LEFT" style="-fx-padding: 5 0 0 0;">
+            <Label text="Status:" prefWidth="70"/>
+            <ComboBox fx:id="comboStatus" styleClass="combo-box" prefWidth="215"/>
+        </HBox>
+
+        <!-- Botões -->
+        <HBox spacing="10" alignment="CENTER_RIGHT" style="-fx-padding: 10;">
+            <Button text="🔧 Aplicar" fx:id="btnAplicar" onAction="#handleAplicar"
+                   defaultButton="true" styleClass="button-gray"/>
+            <Button text="❌ Cancelar" fx:id="btnCancelar" onAction="#handleCancelar" 
+                   styleClass="button-cancel"/>
+        </HBox>
+    </children>
+</VBox>

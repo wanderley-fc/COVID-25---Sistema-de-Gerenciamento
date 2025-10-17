@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
+<?import javafx.geometry.Insets?>
+
+<VBox xmlns="http://javafx.com/javafx/24" xmlns:fx="http://javafx.com/fxml/1" spacing="15" 
+      fx:controller="Views.DlgImportController" styleClass="dialog-pane" stylesheets="@styles/style.css">
+    <padding>
+        <Insets top="20" right="25" bottom="15" left="25"/>
+    </padding>
+    
+    <!-- Container para alinhar título com o campo de busca -->
+    <VBox alignment="CENTER_LEFT" spacing="15">
+        <Label text="Selecione um arquivo de texto" styleClass="dialog-title" 
+               style="-fx-font-size: 18;" alignment="TOP_LEFT"/>
+        
+        <HBox spacing="10" alignment="CENTER_LEFT">
+            <TextField fx:id="txtCaminhoArquivo" promptText="Nenhum arquivo selecionado" 
+                       editable="false" HBox.hgrow="ALWAYS" minWidth="300"/>
+            <Button text="🔍 Procurar" onAction="#onBuscarArquivo" styleClass="button-buscar"/>
+        </HBox>
+    </VBox>
+    
+    <HBox spacing="10" alignment="CENTER_RIGHT">
+        <Button text="📥 Importar" onAction="#onImportar" styleClass="button-exImp" 
+                defaultButton="true" fx:id="btnImportar"/>
+        <Button text="❌ Cancelar" onAction="#onCancelar" styleClass="button-cancel"/>
+    </HBox>
+</VBox>
